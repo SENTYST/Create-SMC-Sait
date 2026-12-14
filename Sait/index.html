@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create SMC — механический Minecraft-сервер</title>
+  <meta name="description" content="Create SMC — Minecraft-сервер с модом Create. Заводы, автоматизация и общий мир. Заходи в Discord, устанавливай сборку и играй вместе с другими." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" type="image/png" href="img/avatar.png" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="Create SMC — на главную">
+        <img src="img/avatar.png" alt="Аватарка Create SMC" class="logo__img" />
+        <span class="logo__text"><em>SMC</em></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a href="#top" class="nav__link">Главная</a>
+        <a href="#about" class="nav__link">О сервере</a>
+        <a href="#how" class="nav__link">Как играть</a>
+        <a href="#donate" class="nav__link">Донат</a>
+        <a href="https://discord.gg/JJ9uyjrTZs" target="_blank" rel="noopener" class="btn btn--accent nav__cta">В Discord</a>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__depth" aria-hidden="true">
+        <span class="hero__grid"></span>
+        <span class="hero__shaft"></span>
+        <span class="spark spark--1"></span>
+        <span class="spark spark--2"></span>
+        <span class="spark spark--3"></span>
+        <span class="spark spark--4"></span>
+        <span class="spark spark--5"></span>
+        <span class="spark spark--6"></span>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="hero__overline">CREATE SMC <span> / </span> МЕХАНИКА И ИНЖЕНЕРИЯ</p>
+          <h1 class="hero__title">MECHANICS<span class="hero__title-mark">.</span></h1>
+          <p class="hero__subtitle">Механика в чистом виде.</p>
+          <p class="hero__text">Create SMC — Minecraft-сервер с модом Create. Строй заводы, автоматизируй производство и играй вместе с другими на одном общем мире.</p>
+
+          <div class="hero__actions">
+            <a href="https://discord.gg/JJ9uyjrTZs" target="_blank" rel="noopener" class="btn btn--primary">
+              <span class="btn__label">
+                <svg class="btn__discord-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.73 5.12A19.1 19.1 0 0 0 15.04 3.7a13.2 13.2 0 0 0-.6 1.24 17.7 17.7 0 0 0-4.88 0 13.2 13.2 0 0 0-.61-1.24 19 19 0 0 0-4.7 1.42C1.28 9.5.48 13.78.88 18a19.2 19.2 0 0 0 5.76 2.9c.46-.62.87-1.29 1.22-1.99a12.5 12.5 0 0 1-1.92-.92l.47-.37a13.6 13.6 0 0 0 11.18 0l.47.37c-.61.36-1.25.67-1.93.92.35.7.76 1.37 1.22 1.99a19 19 0 0 0 5.77-2.9c.47-4.9-.8-9.13-3.39-12.88ZM8.49 15.3c-1.12 0-2.04-1.02-2.04-2.27 0-1.26.9-2.28 2.04-2.28 1.14 0 2.05 1.02 2.03 2.28 0 1.25-.9 2.27-2.03 2.27Zm7.02 0c-1.12 0-2.03-1.02-2.03-2.27 0-1.26.9-2.28 2.03-2.28 1.15 0 2.05 1.02 2.04 2.28 0 1.25-.9 2.27-2.04 2.27Z"/></svg>
+                Вступить в Discord
+              </span>
+              <span class="btn__sub">Анонсы и сборка модов</span>
+            </a>
+            <button class="btn btn--ghost btn--ip" id="copyIpBtn" data-ip="smc.wellduck.org" type="button">
+              <span class="btn__label">Адрес сервера</span>
+              <span class="btn__ip">smc.wellduck.org</span>
+            </button>
+          </div>
+          <p class="hero__hint" id="copyHint" role="status" aria-live="polite">Нажмите, чтобы скопировать IP сервера</p>
+        </div>
+
+        <div class="hero__art">
+          <span class="hero__ring hero__ring--outer"></span>
+          <span class="hero__ring hero__ring--inner"></span>
+          <img src="img/banner.png" alt="SMC Create — логотип сервера" class="hero__logo" />
+        </div>
+      </div>
+
+      <div class="hero__belt" aria-hidden="true"></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about__head">
+          <div>
+            <p class="section__label">01 / О сервере</p>
+            <h2 class="section__title">Сервер про механику и совместное строительство.</h2>
+          </div>
+          <p class="about__text">Create SMC — небольшой сервер с модом Create. Приватов нет, поэтому мир здесь один на всех: строишь что-то классное — и не ломаешь чужое. Игроков немного, зато все знают друг друга по имени.</p>
+        </div>
+
+        <div class="about__grid">
+          <article class="feature feature--lead">
+            <span class="feature__num">01</span>
+            <h3 class="feature__title">Честный Create</h3>
+            <p class="feature__text">Никаких лишних плагинов на сервере. Только сама механика мода, как она задумана.</p>
+            <span class="feature__rivets" aria-hidden="true"></span>
+          </article>
+
+          <div class="about__list">
+            <article class="about-line">
+              <span class="about-line__num">02</span>
+              <div>
+                <h3 class="about-line__title">Общий мир</h3>
+                <p class="about-line__text">Без приватов и регионов. Мир держится на доверии — и это работает.</p>
+              </div>
+            </article>
+            <article class="about-line">
+              <span class="about-line__num">03</span>
+              <div>
+                <h3 class="about-line__title">Сборка и помощь</h3>
+                <p class="about-line__text">Сборка модов и инструкции лежат в Discord. Если что-то не запускается — подскажут.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW TO PLAY -->
+    <section class="section section--alt" id="how">
+      <div class="container">
+        <div class="about__head">
+          <div>
+            <p class="section__label">02 / Как играть</p>
+            <h2 class="section__title">Три шага до игры.</h2>
+          </div>
+          <p class="about__text">Верификация нужна, чтобы на сервер не заходили чужие люди. Сборка модов и инструкции лежат прямо в Discord.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step">
+            <span class="step__num">01</span>
+            <h3 class="step__title">Зайти в Discord</h3>
+            <p class="step__text">Зайди на наш Discord-сервер и пройди верификацию.</p>
+            <a href="https://discord.gg/JJ9uyjrTZs" target="_blank" rel="noopener" class="btn btn--small btn--ghost">Открыть Discord</a>
+          </li>
+          <li class="step">
+            <span class="step__num">02</span>
+            <h3 class="step__title">Установить сборку</h3>
+            <p class="step__text">Скачай сборку модов из Discord и установи её.</p>
+            <a href="https://discord.gg/JJ9uyjrTZs" target="_blank" rel="noopener" class="btn btn--small btn--ghost">Скачать сборку</a>
+          </li>
+          <li class="step step--accent">
+            <span class="step__num">03</span>
+            <h3 class="step__title">Зайти на сервер</h3>
+            <p class="step__text">Открой Minecraft, зайди в мультиплеер и введи адрес:</p>
+            <button class="ip-chip" id="copyIpBtn2" data-ip="smc.wellduck.org" type="button" title="Нажмите, чтобы скопировать">
+              smc.wellduck.org
+              <span class="ip-chip__copy">копировать</span>
+            </button>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- DONATE -->
+    <section class="section" id="donate">
+      <div class="container">
+        <div class="section__heading">
+          <div>
+            <p class="section__label">03 / Поддержка</p>
+            <h2 class="section__title">Поддержите сервер<span>.</span></h2>
+          </div>
+          <p class="section__desc">Донат — добровольная помощь проекту. Любая сумма, оплата проходит через ЮKassa на защищённой странице.</p>
+        </div>
+
+        <div class="donate">
+          <div class="donate__info">
+            <h3 class="donate__title">Любая сумма — любая помощь.</h3>
+            <p class="donate__text">Средства идут на хостинг, оплату сервера и развитие проекта. Донат разовый, без подписок и обязательств.</p>
+            <ul class="donate__points">
+              <li>Оплата картой на защищённой странице ЮKassa</li>
+              <li>Можно ввести свою сумму — от 1 ₽</li>
+              <li>Сервер не получает и не хранит данные вашей карты</li>
+            </ul>
+            <p class="donate__seller">Платежи принимает самозанятый Агафонов Пётр Михайлович, ИНН 504223912805. <a href="requisites.html">Реквизиты продавца</a></p>
+          </div>
+
+          <form class="donate__form" id="donateForm" novalidate>
+            <div class="donate__presets" role="group" aria-label="Быстрый выбор суммы">
+              <button type="button" class="amount-chip" data-amount="100">100 ₽</button>
+              <button type="button" class="amount-chip is-active" data-amount="300">300 ₽</button>
+              <button type="button" class="amount-chip" data-amount="500">500 ₽</button>
+              <button type="button" class="amount-chip" data-amount="1000">1000 ₽</button>
+            </div>
+
+            <label class="donate__label" for="donateAmount">Сумма, ₽</label>
+            <input class="donate__input" id="donateAmount" name="amount" type="number" inputmode="decimal" min="1" max="100000" step="any" value="300" required />
+
+            <label class="donate__label" for="donateEmail">Email для чека <span>(необязательно)</span></label>
+            <input class="donate__input" id="donateEmail" name="email" type="email" placeholder="you@example.ru" autocomplete="email" />
+
+            <button class="btn btn--primary donate__submit" type="submit" id="donateSubmit">
+              <span class="btn__label" id="donateSubmitLabel">Пожертвовать</span>
+              <span class="btn__sub" id="donateSubmitSub">Оплата картой через ЮKassa</span>
+            </button>
+
+            <p class="donate__status" id="donateStatus" role="status" aria-live="polite"></p>
+            <p class="donate__note">Нажимая «Пожертвовать», вы переходите на платёжную страницу ЮKassa и принимаете условия <a href="offer.html">публичной оферты</a> и <a href="privacy.html">политики обработки персональных данных</a>. Донат — добровольная поддержка сервера.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOCIALS -->
+    <section class="section section--alt" id="socials">
+      <div class="container">
+        <div class="section__heading">
+          <div>
+            <p class="section__label">04 / Контакты</p>
+            <h2 class="section__title">Мы в сети<span>.</span></h2>
+          </div>
+          <p class="section__desc">Новости, сборка модов и общение — в наших соцсетях.</p>
+        </div>
+
+        <div class="social-grid">
+          <a href="https://discord.gg/JJ9uyjrTZs" target="_blank" rel="noopener" class="social-card">
+            <div class="social-card__top">
+              <span class="social-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.32 4.37a19.8 19.8 0 0 0-4.93-1.51 13.8 13.8 0 0 0-.64 1.28 18.3 18.3 0 0 0-5.5 0 13.8 13.8 0 0 0-.64-1.28c-1.71.29-3.37.8-4.93 1.51A20.3 20.3 0 0 0 .1 18.06a19.9 19.9 0 0 0 6.07 3.03c.49-.66.93-1.37 1.3-2.1a12.9 12.9 0 0 1-2.05-.98c.17-.12.34-.25.5-.38a14.2 14.2 0 0 0 12.16 0c.16.13.33.26.5.38-.65.38-1.34.72-2.05.98.37.73.81 1.44 1.3 2.1a19.8 19.8 0 0 0 6.07-3.03 20.2 20.2 0 0 0-3.58-13.69zM8.02 15.33c-1.18 0-2.16-1.08-2.16-2.42s.95-2.42 2.16-2.42 2.18 1.09 2.16 2.42c0 1.34-.95 2.42-2.16 2.42zm7.96 0c-1.18 0-2.16-1.08-2.16-2.42s.95-2.42 2.16-2.42 2.18 1.09 2.16 2.42c0 1.34-.95 2.42-2.16 2.42z"/></svg>
+              </span>
+              <span class="social-card__arrow" aria-hidden="true">↗</span>
+            </div>
+            <h3 class="social-card__title">Discord</h3>
+            <p class="social-card__text">Основная площадка. Общение, анонсы, поиск напарников.</p>
+            <span class="social-card__link">discord.gg/JJ9uyjrTZs</span>
+          </a>
+
+          <a href="https://t.me/CreateSMC" target="_blank" rel="noopener" class="social-card">
+            <div class="social-card__top">
+              <span class="social-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.6 2.7 12.1c-.65.25-.64 1.17.02 1.4l4.77 1.65 1.83 5.7c.2.63 1 .77 1.4.27l2.7-3.3 5.04 3.7c.5.37 1.24.1 1.4-.5l2.1-14.1c.14-.85-.7-1.54-1.06-.32zM8.5 13.1l9.7-7.1c.1-.08.24.06.15.16l-8 7.7-.3 3-1.55-3.76z"/></svg>
+              </span>
+              <span class="social-card__arrow" aria-hidden="true">↗</span>
+            </div>
+            <h3 class="social-card__title">Telegram</h3>
+            <p class="social-card__text">Новости и обновления сервера.</p>
+            <span class="social-card__link">t.me/CreateSMC</span>
+          </a>
+
+          <a href="https://www.tiktok.com/@createsmc0" target="_blank" rel="noopener" class="social-card">
+            <div class="social-card__top">
+              <span class="social-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 7.2a5.6 5.6 0 0 1-3.4-1.1A5.6 5.6 0 0 1 15 3H12v13.3a2.9 2.9 0 0 1-2.1 2.8 2.9 2.9 0 0 1-3.2-.7 2.9 2.9 0 0 1-.6-3.2 2.9 2.9 0 0 1 2.6-1.7c.3 0 .6 0 .9.1V8.4a6 6 0 0 0-.9-.1 5.9 5.9 0 0 0-4.3 1.8 6 6 0 0 0-1.2 3.7 6 6 0 0 0 1.2 3.7 5.9 5.9 0 0 0 4.4 1.9 5.9 5.9 0 0 0 4.3-1.8 6 6 0 0 0 1.9-4.4V9.6a5.6 5.6 0 0 0 3.3 1.1 5.6 5.6 0 0 0 1.3-.8v-3a.7.7 0 0 0-.6-.7z"/></svg>
+              </span>
+              <span class="social-card__arrow" aria-hidden="true">↗</span>
+            </div>
+            <h3 class="social-card__title">TikTok</h3>
+            <p class="social-card__text">Видео с постройками и механизмами.</p>
+            <span class="social-card__link">@createsmc0</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <p class="footer__copy">Create SMC © 2026 • Minecraft-сервер с модом Create. Не связан с Mojang AB.</p>
+        <p class="footer__seller">Платежи принимает самозанятый Агафонов Пётр Михайлович · ИНН 504223912805 · <a href="requisites.html">реквизиты</a></p>
+      </div>
+      <nav class="footer__links" aria-label="Соцсети и донат">
+        <a href="#donate">Донат</a>
+        <a href="https://discord.gg/JJ9uyjrTZs" target="_blank" rel="noopener">Discord</a>
+        <a href="https://t.me/CreateSMC" target="_blank" rel="noopener">Telegram</a>
+        <a href="https://www.tiktok.com/@createsmc0" target="_blank" rel="noopener">TikTok</a>
+      </nav>
+    </div>
+    <div class="container footer__doclinks">
+      <a href="requisites.html">Реквизиты продавца</a>
+      <a href="offer.html">Публичная оферта</a>
+      <a href="privacy.html">Политика конфиденциальности</a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
